@@ -5,4 +5,3 @@ Despite significant efforts in Nepal to prevent road accidents through sustainab
 # Project Briefing
 Spatial Computing with Arduino is a powerful Web of Things (WOT) software platform that seamlessly integrates website and Internet of things functionality into a single code base. It enables remote computers to comprehensively understand and visualize the surrounding environment of a moving-edge IoT device in the real world. By measuring factors such as temperature, location, and speed of a moving object, as well as detecting nearby objects, this project aims to prevent accidents by developing a deeper understanding of the mechanical device's environment. With features such as speed violation detection, drunk and drive detection, and weather forecasting through internet-connected temperature sensors, Spatial Computing with Arduino offers a highly versatile, user-friendly, and futuristic approach to accident prevention.
 
-# Profilem Domain and Solution
