@@ -1,0 +1,8 @@
+Welcome to the No-Accident wiki!
+# Introduction
+Despite significant efforts in Nepal to prevent road accidents through sustainable road development, license plate detection, accident management systems, and law enforcement, the country still experiences an average of seven deaths per day due to road accidents. Most of these efforts focus on post-accident management, but little has been done to prevent accidents from occurring in the first place. In this project, I aim to develop a proof-of-concept that can address the leading causes of road accidents, such as speeding and system failure. By combining spatial computing, which involves making a system aware of its surroundings, with other technologies like Arduino, we can create a prototype that has the potential to significantly reduce the number of road accidents in Nepal and beyond.
+
+# Project Briefing
+Spatial Computing with Arduino is a powerful Web of Things (WOT) software platform that seamlessly integrates website and Internet of things functionality into a single code base. It enables remote computers to comprehensively understand and visualize the surrounding environment of a moving-edge IoT device in the real world. By measuring factors such as temperature, location, and speed of a moving object, as well as detecting nearby objects, this project aims to prevent accidents by developing a deeper understanding of the mechanical device's environment. With features such as speed violation detection, drunk and drive detection, and weather forecasting through internet-connected temperature sensors, Spatial Computing with Arduino offers a highly versatile, user-friendly, and futuristic approach to accident prevention.
+
+# Profilem Domain and Solution
